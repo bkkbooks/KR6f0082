@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0082/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說阿彌陀經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T12/T12n0366.xml
+    old_id: T12n0366
+hash: sha256:84363fa10a8e1909da0cf48e4c7982d9336dd85ea16d19f94c9e7ebe9691b3fa
