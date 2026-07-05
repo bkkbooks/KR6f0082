@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6f0082_000.yaml, hash: 'sha256:84363fa10a8e1909da0cf48e4c7982d9336dd85ea16d19f94c9e7ebe9691b3fa'}
-  - {seq: 1, filename: KR6f0082_001.yaml, hash: 'sha256:13c6e04deb4d747c7ac47a4f4d590f26fce7f9515223530e33a7e5c5570469b2'}
+  - {seq: 1, filename: KR6f0082_001.yaml, hash: 'sha256:88c83a9c0e3583d21fe8ddbe064a2d27fcc9433ba48b3ad91368bfa07f5f4ccf'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6f0082_001.markers.yaml, hash: 'sha256:8c4761c8ddf0a5a0ea3cb5ef2e361dace4135b3776e750f3cddecd5531c39a65'}
+  - {seq: 0, role: markers, filename: assets/KR6f0082_000.markers.yaml, hash: 'sha256:7648856b5268b2d2dcbe7624f76a9c30cb60a3ca0fd1433a3cfeacfa8bafdb0d'}
+  - {seq: 1, role: markers, filename: assets/KR6f0082_001.markers.yaml, hash: 'sha256:1e1763368cb11160e1373ceb686682f6217d4b7c1818c0630a25e43d9f0d6cd6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說阿彌陀經
   type: juan
   level: 1
-hash: sha256:4e85059ac8a67e54ac31a7945cb7e19737d795416c1adae942cd5e1ab135117c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:92bdaf041319b1580db587bf7bc5644b6262212dac8da08c815f327dd5b7edfb
